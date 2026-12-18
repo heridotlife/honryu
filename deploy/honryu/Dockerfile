@@ -13,7 +13,7 @@
 # alone does not make this build reproducible, and a compromised or simply
 # re-pushed tag would silently change the compiler that produces the binaries.
 # Digest resolved with `docker buildx imagetools inspect` at pin time.
-FROM golang:1.26.9@sha256:37cfcca63222ec499bec5e8ad7aad52dbf7529db36d5812b8eae2f0621aa92d6 AS build
+FROM golang:1.26.12@sha256:5f240956f965ebed294243ca174e775f8357e25d3a7bce8923d69c0909b08f7f AS build
 ARG CMD=api
 WORKDIR /src
 COPY go.mod go.sum ./
